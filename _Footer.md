@@ -1,0 +1,1 @@
+Wszelkie prawa zastrzeżone przez videosv2 2017
